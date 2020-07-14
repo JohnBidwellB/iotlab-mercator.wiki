@@ -18,6 +18,8 @@ Para ejecutar un nuevo experimento ir a [New experiment](https://www.iot-lab.inf
 
 Es posible interactuar y monitorear los nodos desde la línea de comandos utilizando **netcat**. Para esto en la terminal `nc <devicehostname> 20000`, donde <devicehostname> corresponde al nodo a monitorear. Ejemplo `nc m3-118.grenoble.iot-lab.info 20000`.
 
+![netcat](https://i.ibb.co/bzrKtbK/Screen-Shot-2020-07-14-at-02-10-23.png)
+
 En caso de tener un experimento con varios nodos, el utilizar netcat resulta dificil debido a que se requiere utilizar una terminal por cada nodo a monitorear. Para resolver este problema existe el script **serial aggregator** que dentro de la CLI de IoT-LAB permite monitorear los nodos de una manera más sencilla.
 
 Para utilizar serial aggregator se debe generar el script. Para esto, iniciar sesión vía SSH y crear el fichero `aggregator_script` con el siguiente contenido:
