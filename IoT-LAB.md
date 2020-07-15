@@ -1,5 +1,3 @@
-Phasellus gravida semper nisi. Pellentesque dapibus hendrerit tortor. Curabitur vestibulum aliquam leo. Etiam ultricies nisi vel augue. Praesent egestas neque eu enim.
+[IoT-LAB](https://www.iot-lab.info/) proporciona una instalación adecuada para probar redes utilizando dispositivos con pequeños sensores inalámbricos y objetos de comunicación heterogéneos.
 
-Phasellus accumsan cursus velit. Quisque malesuada placerat nisl. Praesent egestas tristique nibh. Etiam imperdiet imperdiet orci. In hac habitasse platea dictumst.
-
-Fusce commodo aliquam arcu. Praesent blandit laoreet nibh. Cras ultricies mi eu turpis hendrerit fringilla. Quisque ut nisi. Fusce commodo aliquam arcu.
+IoT-LAB proporciona Testbed, que es una plataforma abierta que permite saber qué es lo que está pasando en los experimentos a través del  monitoreo de consumo de energía o la señal de radio de cada dispositivo y analizar protocolos de red con paquetes de herramientas de medición.
