@@ -30,7 +30,7 @@ plot_oml_radio -i ~/.iot-lab/<experiment_id>/radio/<node>.oml
 
 Para poder visualizar los datos de manera local:
 
-* Clonar repositorio de OML Plot Tools:
+* Clonar repositorio de [OML Plot Tools](https://github.com/iot-lab/oml-plot-tools):
 
 ```git
 git clone https://github.com/iot-lab/oml-plot-tools.git
