@@ -18,6 +18,8 @@ Se puede graficar la data recopilada utilizando las herramientas **OML Plot Tool
 plot_oml_consum -i ~/.iot-lab/<experiment_id>/consumption/<node>.oml
 ```
 
+![Gráficos IoT-LAB](https://i.ibb.co/YySDNDy/Screen-Shot-2020-07-15-at-15-18-20.png)
+
 * Para graficar la intensidad de la señal de radio emitida por el nodo.
 
 ```bash
