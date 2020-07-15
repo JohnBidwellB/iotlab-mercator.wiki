@@ -1,4 +1,4 @@
-Lorem ipsum
+Los siguientes pasos son necesarios para poder ejecutar en IoT-LAB experimentos basados en mercator.
 
 ## Prerrequisitos y preparación
 
