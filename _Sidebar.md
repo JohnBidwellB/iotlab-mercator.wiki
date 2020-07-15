@@ -7,5 +7,6 @@
 
 **[Mercator](https://github.com/JohnBidwellB/iotlab-mercator/wiki/Mercator)**
 * [Preparación](https://github.com/JohnBidwellB/iotlab-mercator/wiki/Preparaci%C3%B3n)
+* [Ejecutar experimento](https://github.com/JohnBidwellB/iotlab-mercator/wiki/Ejecutar-experimento)
 
 **Análisis de datos**
