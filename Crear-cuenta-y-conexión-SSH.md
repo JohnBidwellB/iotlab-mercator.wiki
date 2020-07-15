@@ -1,7 +1,3 @@
-IoT-LAB proporciona una instalación adecuada para probar redes utilizando dispositivos con pequeños sensores inalámbricos y objetos de comunicación heterogéneos.
-
-IoT-LAB proporciona Testbed, que es una plataforma abierta que permite saber qué es lo que está pasando en los experimentos monitoreando el consumo de energía o la señal de radio de cada dispositivo. Analyze network protocol with packet sniffer tools.
-
 ## Creación de cuenta y configuración de entorno
 
 Ingresar a https://www.iot-lab.info/testbed/signup y crear una cuenta.
